@@ -1,0 +1,1271 @@
+[
+  {
+    "id": 1,
+    "title": "Blueming",
+    "artist": "아이유",
+    "album": "Love Poem - EP",
+    "genre": "K-POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 217
+  },
+  {
+    "id": 2,
+    "title": "주저하는 연인들을 위해",
+    "artist": "잔나비",
+    "album": "Legend",
+    "genre": "인디",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 265
+  },
+  {
+    "id": 3,
+    "title": "Ditto",
+    "artist": "NewJeans",
+    "album": "Ditto - Single",
+    "genre": "K-POP",
+    "moods": [
+      "calm",
+      "lonely",
+      "excited"
+    ],
+    "duration": 186
+  },
+  {
+    "id": 4,
+    "title": "seasons",
+    "artist": "wave to earth",
+    "album": "summer flows 0.02 - EP",
+    "genre": "인디",
+    "moods": [
+      "calm",
+      "lonely"
+    ],
+    "duration": 256
+  },
+  {
+    "id": 5,
+    "title": "한 페이지가 될 수 있게",
+    "artist": "DAY6",
+    "album": "The Book of Us : Gravity - EP",
+    "genre": "록",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 206
+  },
+  {
+    "id": 6,
+    "title": "From The Start",
+    "artist": "Laufey",
+    "album": "Bewitched",
+    "genre": "재즈",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 170
+  },
+  {
+    "id": 7,
+    "title": "밤편지",
+    "artist": "아이유",
+    "album": "Palette",
+    "genre": "발라드",
+    "moods": [
+      "calm",
+      "lonely"
+    ],
+    "duration": 253
+  },
+  {
+    "id": 8,
+    "title": "A Sky Full of Stars",
+    "artist": "Coldplay",
+    "album": "Ghost Stories",
+    "genre": "POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 268
+  },
+  {
+    "id": 9,
+    "title": "Love Lee",
+    "artist": "AKMU",
+    "album": "Love Lee - Single",
+    "genre": "K-POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 180
+  },
+  {
+    "id": 10,
+    "title": "200%",
+    "artist": "AKMU",
+    "album": "PLAY",
+    "genre": "K-POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 193
+  },
+  {
+    "id": 11,
+    "title": "DINOSAUR",
+    "artist": "AKMU",
+    "album": "SUMMER EPISODE - EP",
+    "genre": "K-POP",
+    "moods": [
+      "angry",
+      "lonely"
+    ],
+    "duration": 241
+  },
+  {
+    "id": 12,
+    "title": "ocean eyes",
+    "artist": "Billie Eilish",
+    "album": "dont smile at me",
+    "genre": "POP",
+    "moods": [
+      "calm",
+      "lonely"
+    ],
+    "duration": 200
+  },
+  {
+    "id": 13,
+    "title": "WILDFLOWER",
+    "artist": "Billie Eilish",
+    "album": "HIT ME HARD AND SOFT",
+    "genre": "POP",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 261
+  },
+  {
+    "id": 14,
+    "title": "BIRDS OF A FEATHER",
+    "artist": "Billie Eilish",
+    "album": "HIT ME HARD AND SOFT",
+    "genre": "POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 210
+  },
+  {
+    "id": 15,
+    "title": "lovely",
+    "artist": "Billie Eilish",
+    "album": "lovely - Single",
+    "genre": "POP",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 200
+  },
+  {
+    "id": 16,
+    "title": "What Was I Made For? (From The Motion Picture \"Barbie\")",
+    "artist": "Billie Eilish",
+    "album": "What Was I Made For? (From The Motion Picture \"Barbie\") - Single",
+    "genre": "POP",
+    "moods": [
+      "sad",
+      "calm"
+    ],
+    "duration": 222
+  },
+  {
+    "id": 17,
+    "title": "when the party's over",
+    "artist": "Billie Eilish",
+    "album": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+    "genre": "POP",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 196
+  },
+  {
+    "id": 18,
+    "title": "Just the Way You Are",
+    "artist": "Bruno Mars",
+    "album": "Doo-Wops & Hooligans (Deluxe)",
+    "genre": "POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 221
+  },
+  {
+    "id": 19,
+    "title": "When I Was Your Man",
+    "artist": "Bruno Mars",
+    "album": "Unorthodox Jukebox",
+    "genre": "POP",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 214
+  },
+  {
+    "id": 20,
+    "title": "Talking to the Moon",
+    "artist": "Bruno Mars",
+    "album": "Doo-Wops & Hooligans",
+    "genre": "POP",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 218
+  },
+  {
+    "id": 21,
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "album": "Parachutes",
+    "genre": "록",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 269
+  },
+  {
+    "id": 22,
+    "title": "Viva La Vida",
+    "artist": "Coldplay",
+    "album": "Viva La Vida or Death and All His Friends",
+    "genre": "록",
+    "moods": [
+      "happy",
+      "angry"
+    ],
+    "duration": 241
+  },
+  {
+    "id": 23,
+    "title": "The Scientist",
+    "artist": "Coldplay",
+    "album": "A Rush of Blood to the Head",
+    "genre": "록",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 309
+  },
+  {
+    "id": 24,
+    "title": "Sparks",
+    "artist": "Coldplay",
+    "album": "Parachutes",
+    "genre": "록",
+    "moods": [
+      "calm",
+      "lonely"
+    ],
+    "duration": 227
+  },
+  {
+    "id": 25,
+    "title": "Clocks",
+    "artist": "Coldplay",
+    "album": "A Rush of Blood to the Head",
+    "genre": "록",
+    "moods": [
+      "calm",
+      "angry"
+    ],
+    "duration": 307
+  },
+  {
+    "id": 26,
+    "title": "예뻤어",
+    "artist": "DAY6",
+    "album": "Every DAY6 February - Single",
+    "genre": "록",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 283
+  },
+  {
+    "id": 27,
+    "title": "Shoot Me",
+    "artist": "DAY6",
+    "album": "Shoot Me : Youth Part 1 - EP",
+    "genre": "록",
+    "moods": [
+      "angry"
+    ],
+    "duration": 176
+  },
+  {
+    "id": 28,
+    "title": "Love me or Leave me",
+    "artist": "DAY6",
+    "album": "The Book of Us : The Demon",
+    "genre": "록",
+    "moods": [
+      "angry",
+      "lonely"
+    ],
+    "duration": 223
+  },
+  {
+    "id": 29,
+    "title": "Welcome to the Show",
+    "artist": "DAY6",
+    "album": "Fourever",
+    "genre": "록",
+    "moods": [
+      "happy",
+      "angry"
+    ],
+    "duration": 217
+  },
+  {
+    "id": 30,
+    "title": "Congratulations",
+    "artist": "DAY6",
+    "album": "The Day - EP",
+    "genre": "록",
+    "moods": [
+      "sad",
+      "angry"
+    ],
+    "duration": 229
+  },
+  {
+    "id": 31,
+    "title": "Basket Case",
+    "artist": "Green Day",
+    "album": "Dookie",
+    "genre": "록",
+    "moods": [
+      "angry"
+    ],
+    "duration": 183
+  },
+  {
+    "id": 32,
+    "title": "When I Come Around",
+    "artist": "Green Day",
+    "album": "Dookie",
+    "genre": "록",
+    "moods": [
+      "angry"
+    ],
+    "duration": 178
+  },
+  {
+    "id": 33,
+    "title": "Holiday",
+    "artist": "Green Day",
+    "album": "American Idiot",
+    "genre": "록",
+    "moods": [
+      "angry"
+    ],
+    "duration": 233
+  },
+  {
+    "id": 34,
+    "title": "Wake Me Up When September Ends",
+    "artist": "Green Day",
+    "album": "American Idiot (Deluxe Edition)",
+    "genre": "록",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 286
+  },
+  {
+    "id": 35,
+    "title": "21 Guns",
+    "artist": "Green Day",
+    "album": "21st Century Breakdown (Deluxe Edition)",
+    "genre": "록",
+    "moods": [
+      "sad",
+      "angry"
+    ],
+    "duration": 322
+  },
+  {
+    "id": 36,
+    "title": "Thunder",
+    "artist": "Imagine Dragons",
+    "album": "Evolve",
+    "genre": "록",
+    "moods": [
+      "happy",
+      "angry"
+    ],
+    "duration": 187
+  },
+  {
+    "id": 37,
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "album": "Evolve",
+    "genre": "록",
+    "moods": [
+      "angry"
+    ],
+    "duration": 204
+  },
+  {
+    "id": 38,
+    "title": "Radioactive",
+    "artist": "Imagine Dragons",
+    "album": "Night Visions",
+    "genre": "록",
+    "moods": [
+      "angry"
+    ],
+    "duration": 187
+  },
+  {
+    "id": 39,
+    "title": "Demons",
+    "artist": "Imagine Dragons",
+    "album": "Night Visions",
+    "genre": "록",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 178
+  },
+  {
+    "id": 40,
+    "title": "Whatever It Takes",
+    "artist": "Imagine Dragons",
+    "album": "Evolve",
+    "genre": "록",
+    "moods": [
+      "angry"
+    ],
+    "duration": 201
+  },
+  {
+    "id": 41,
+    "title": "Lover Girl",
+    "artist": "Laufey",
+    "album": "A Matter Of Time",
+    "genre": "재즈",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 164
+  },
+  {
+    "id": 42,
+    "title": "Promise",
+    "artist": "Laufey",
+    "album": "Bewitched",
+    "genre": "재즈",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 234
+  },
+  {
+    "id": 43,
+    "title": "Falling Behind",
+    "artist": "Laufey",
+    "album": "Everything I Know About Love",
+    "genre": "재즈",
+    "moods": [
+      "calm",
+      "lonely"
+    ],
+    "duration": 174
+  },
+  {
+    "id": 44,
+    "title": "Valentine",
+    "artist": "Laufey",
+    "album": "Valentine - Single",
+    "genre": "재즈",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 169
+  },
+  {
+    "id": 45,
+    "title": "In the End",
+    "artist": "Linkin Park",
+    "album": "Hybrid Theory (Deluxe Edition)",
+    "genre": "록",
+    "moods": [
+      "sad",
+      "angry"
+    ],
+    "duration": 216
+  },
+  {
+    "id": 46,
+    "title": "Somewhere I Belong",
+    "artist": "Linkin Park",
+    "album": "Meteora (Deluxe Edition)",
+    "genre": "록",
+    "moods": [
+      "angry",
+      "lonely"
+    ],
+    "duration": 214
+  },
+  {
+    "id": 47,
+    "title": "Numb",
+    "artist": "Linkin Park",
+    "album": "Meteora",
+    "genre": "록",
+    "moods": [
+      "angry",
+      "lonely"
+    ],
+    "duration": 188
+  },
+  {
+    "id": 48,
+    "title": "What I've Done",
+    "artist": "Linkin Park",
+    "album": "Minutes to Midnight (Deluxe Edition)",
+    "genre": "록",
+    "moods": [
+      "angry"
+    ],
+    "duration": 205
+  },
+  {
+    "id": 49,
+    "title": "Faint",
+    "artist": "Linkin Park",
+    "album": "Meteora (Deluxe Edition)",
+    "genre": "록",
+    "moods": [
+      "angry"
+    ],
+    "duration": 162
+  },
+  {
+    "id": 50,
+    "title": "New Jeans",
+    "artist": "NewJeans",
+    "album": "NewJeans 'Super Shy' - Single",
+    "genre": "K-POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 109
+  },
+  {
+    "id": 51,
+    "title": "OMG",
+    "artist": "NewJeans",
+    "album": "NewJeans 'OMG' - Single",
+    "genre": "K-POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 212
+  },
+  {
+    "id": 52,
+    "title": "Supernatural",
+    "artist": "NewJeans",
+    "album": "Supernatural - Single",
+    "genre": "K-POP",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 191
+  },
+  {
+    "id": 53,
+    "title": "ETA",
+    "artist": "NewJeans",
+    "album": "NewJeans 2nd EP 'Get Up'",
+    "genre": "K-POP",
+    "moods": [
+      "happy",
+      "angry"
+    ],
+    "duration": 151
+  },
+  {
+    "id": 54,
+    "title": "Attention",
+    "artist": "NewJeans",
+    "album": "NewJeans 1st EP 'New Jeans'",
+    "genre": "K-POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 180
+  },
+  {
+    "id": 55,
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "album": "The Platinum Collection",
+    "genre": "록",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 210
+  },
+  {
+    "id": 56,
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "album": "The Platinum Collection",
+    "genre": "록",
+    "moods": [
+      "happy",
+      "angry"
+    ],
+    "duration": 122
+  },
+  {
+    "id": 57,
+    "title": "Another One Bites The Dust",
+    "artist": "Queen",
+    "album": "The Game (Deluxe Edition)",
+    "genre": "록",
+    "moods": [
+      "angry"
+    ],
+    "duration": 215
+  },
+  {
+    "id": 58,
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "album": "1989",
+    "genre": "POP",
+    "moods": [
+      "angry",
+      "excited"
+    ],
+    "duration": 232
+  },
+  {
+    "id": 59,
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "album": "1989",
+    "genre": "POP",
+    "moods": [
+      "happy",
+      "angry"
+    ],
+    "duration": 219
+  },
+  {
+    "id": 60,
+    "title": "You Belong With Me",
+    "artist": "Taylor Swift",
+    "album": "Fearless (Platinum Edition)",
+    "genre": "POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 231
+  },
+  {
+    "id": 61,
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "album": "Lover",
+    "genre": "POP",
+    "moods": [
+      "angry",
+      "excited"
+    ],
+    "duration": 178
+  },
+  {
+    "id": 62,
+    "title": "River Flows In You",
+    "artist": "Yiruma",
+    "album": "Yiruma 2nd Album 'First Love' (The Original & the Very First Recording)",
+    "genre": "클래식",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 189
+  },
+  {
+    "id": 63,
+    "title": "Kiss the Rain",
+    "artist": "Yiruma",
+    "album": "Yiruma 3rd Album 'From The Yellow Room'",
+    "genre": "클래식",
+    "moods": [
+      "sad",
+      "calm"
+    ],
+    "duration": 261
+  },
+  {
+    "id": 64,
+    "title": "It's Your Day",
+    "artist": "Yiruma",
+    "album": "Yiruma 2nd Album 'First Love' (The Original & the Very First Recording)",
+    "genre": "클래식",
+    "moods": [
+      "happy",
+      "calm"
+    ],
+    "duration": 221
+  },
+  {
+    "id": 65,
+    "title": "May Be",
+    "artist": "Yiruma",
+    "album": "Yiruma 2nd Album 'First Love' (The Original & the Very First Recording)",
+    "genre": "클래식",
+    "moods": [
+      "calm",
+      "lonely"
+    ],
+    "duration": 241
+  },
+  {
+    "id": 66,
+    "title": "아무노래",
+    "artist": "ZICO",
+    "album": "Any Song - Single",
+    "genre": "힙합",
+    "moods": [
+      "happy",
+      "angry"
+    ],
+    "duration": 227
+  },
+  {
+    "id": 67,
+    "title": "SPOT! (feat. JENNIE)",
+    "artist": "ZICO",
+    "album": "SPOT! (feat. JENNIE) - Single",
+    "genre": "힙합",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 168
+  },
+  {
+    "id": 68,
+    "title": "새삥",
+    "artist": "ZICO",
+    "album": "Street Man Fighter (SMF) Original, Vol. 3 [Mission by Rank] [Original Television Soundtrack] - EP",
+    "genre": "힙합",
+    "moods": [
+      "angry"
+    ],
+    "duration": 147
+  },
+  {
+    "id": 69,
+    "title": "Whiplash",
+    "artist": "aespa",
+    "album": "Whiplash - The 5th Mini Album - EP",
+    "genre": "K-POP",
+    "moods": [
+      "angry"
+    ],
+    "duration": 183
+  },
+  {
+    "id": 70,
+    "title": "Drama",
+    "artist": "aespa",
+    "album": "Drama - The 4th Mini Album",
+    "genre": "K-POP",
+    "moods": [
+      "angry"
+    ],
+    "duration": 215
+  },
+  {
+    "id": 71,
+    "title": "Armageddon",
+    "artist": "aespa",
+    "album": "Armageddon - The 1st Album",
+    "genre": "K-POP",
+    "moods": [
+      "angry"
+    ],
+    "duration": 196
+  },
+  {
+    "id": 72,
+    "title": "Supernova",
+    "artist": "aespa",
+    "album": "Supernova - Single",
+    "genre": "K-POP",
+    "moods": [
+      "happy",
+      "angry"
+    ],
+    "duration": 179
+  },
+  {
+    "id": 73,
+    "title": "love.",
+    "artist": "wave to earth",
+    "album": "0.1 flaws and all.",
+    "genre": "인디",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 308
+  },
+  {
+    "id": 74,
+    "title": "homesick",
+    "artist": "wave to earth",
+    "album": "0.1 flaws and all.",
+    "genre": "인디",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 306
+  },
+  {
+    "id": 75,
+    "title": "bad",
+    "artist": "wave to earth",
+    "album": "0.1 flaws and all.",
+    "genre": "인디",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 263
+  },
+  {
+    "id": 76,
+    "title": "EVERYTHING",
+    "artist": "검정치마",
+    "album": "TEAM BABY",
+    "genre": "인디",
+    "moods": [
+      "calm",
+      "lonely"
+    ],
+    "duration": 293
+  },
+  {
+    "id": 77,
+    "title": "Antifreeze",
+    "artist": "검정치마",
+    "album": "201 (Special Edition)",
+    "genre": "인디",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 244
+  },
+  {
+    "id": 78,
+    "title": "Hollywood",
+    "artist": "검정치마",
+    "album": "Hollywood - Single",
+    "genre": "인디",
+    "moods": [
+      "calm",
+      "lonely"
+    ],
+    "duration": 331
+  },
+  {
+    "id": 79,
+    "title": "Square (2017)",
+    "artist": "백예린",
+    "album": "Every letter I sent you.",
+    "genre": "R&B",
+    "moods": [
+      "happy",
+      "calm"
+    ],
+    "duration": 262
+  },
+  {
+    "id": 80,
+    "title": "Antifreeze",
+    "artist": "백예린",
+    "album": "Love, Yerin - EP",
+    "genre": "R&B",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 246
+  },
+  {
+    "id": 81,
+    "title": "그건 아마 우리의 잘못은 아닐 거야",
+    "artist": "백예린",
+    "album": "Our Love is Great",
+    "genre": "R&B",
+    "moods": [
+      "calm",
+      "lonely"
+    ],
+    "duration": 233
+  },
+  {
+    "id": 82,
+    "title": "Bye bye my blue",
+    "artist": "백예린",
+    "album": "Bye bye my blue - Single",
+    "genre": "R&B",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 203
+  },
+  {
+    "id": 83,
+    "title": "우주를 건너",
+    "artist": "백예린",
+    "album": "FRANK - EP",
+    "genre": "R&B",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 247
+  },
+  {
+    "id": 84,
+    "title": "0310",
+    "artist": "백예린",
+    "album": "Every letter I sent you.",
+    "genre": "R&B",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 238
+  },
+  {
+    "id": 85,
+    "title": "썸 탈꺼야",
+    "artist": "볼빨간사춘기",
+    "album": "Red Diary Page.1 - EP",
+    "genre": "인디",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 181
+  },
+  {
+    "id": 86,
+    "title": "우주를 줄게",
+    "artist": "볼빨간사춘기",
+    "album": "Full Album RED PLANET",
+    "genre": "인디",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 214
+  },
+  {
+    "id": 87,
+    "title": "나의 사춘기에게",
+    "artist": "볼빨간사춘기",
+    "album": "Red Diary Page.1 - EP",
+    "genre": "인디",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 223
+  },
+  {
+    "id": 88,
+    "title": "여행",
+    "artist": "볼빨간사춘기",
+    "album": "Red Diary, Page. 2 - EP",
+    "genre": "인디",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 221
+  },
+  {
+    "id": 89,
+    "title": "거리에서",
+    "artist": "성시경",
+    "album": "The Ballads",
+    "genre": "발라드",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 279
+  },
+  {
+    "id": 90,
+    "title": "너의 모든 순간",
+    "artist": "성시경",
+    "album": "My Love From the Star (Original Soundtrack) Part 7 - Single",
+    "genre": "발라드",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 243
+  },
+  {
+    "id": 91,
+    "title": "두 사람",
+    "artist": "성시경",
+    "album": "다시 꿈꾸고 싶다",
+    "genre": "발라드",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 256
+  },
+  {
+    "id": 92,
+    "title": "희재",
+    "artist": "성시경",
+    "album": "HeeJae (Original Motion Picture Soundtrack)",
+    "genre": "발라드",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 281
+  },
+  {
+    "id": 93,
+    "title": "Love wins all",
+    "artist": "아이유",
+    "album": "Love wins all - Single",
+    "genre": "K-POP",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 271
+  },
+  {
+    "id": 94,
+    "title": "라일락",
+    "artist": "아이유",
+    "album": "IU 5th Album 'LILAC'",
+    "genre": "K-POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 214
+  },
+  {
+    "id": 95,
+    "title": "좋은 날",
+    "artist": "아이유",
+    "album": "Real",
+    "genre": "K-POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 234
+  },
+  {
+    "id": 96,
+    "title": "너랑 나",
+    "artist": "아이유",
+    "album": "Last Fantasy",
+    "genre": "K-POP",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 240
+  },
+  {
+    "id": 97,
+    "title": "사건의 지평선",
+    "artist": "윤하",
+    "album": "YOUNHA 6th Album Repackage 'END THEORY : Final Edition'",
+    "genre": "록",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 301
+  },
+  {
+    "id": 98,
+    "title": "혜성",
+    "artist": "윤하",
+    "album": "혜성",
+    "genre": "록",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 195
+  },
+  {
+    "id": 99,
+    "title": "비밀번호 486",
+    "artist": "윤하",
+    "album": "고백하기 좋은 날 (Special Edition)",
+    "genre": "록",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 228
+  },
+  {
+    "id": 100,
+    "title": "오르트구름",
+    "artist": "윤하",
+    "album": "YOUNHA 6th Album 'END THEORY'",
+    "genre": "록",
+    "moods": [
+      "happy",
+      "angry"
+    ],
+    "duration": 207
+  },
+  {
+    "id": 101,
+    "title": "Small girl (feat. D.O.)",
+    "artist": "이영지",
+    "album": "16 fantasy - EP",
+    "genre": "힙합",
+    "moods": [
+      "happy",
+      "excited"
+    ],
+    "duration": 190
+  },
+  {
+    "id": 102,
+    "title": "NOT SORRY (feat. pH-1)",
+    "artist": "이영지",
+    "album": "SHOW ME the MONEY 11 Episode 3",
+    "genre": "힙합",
+    "moods": [
+      "angry"
+    ],
+    "duration": 236
+  },
+  {
+    "id": 103,
+    "title": "Smoke",
+    "artist": "이영지",
+    "album": "Street Woman Fighter2 (SWF2) Class Mission - EP",
+    "genre": "힙합",
+    "moods": [
+      "angry"
+    ],
+    "duration": 210
+  },
+  {
+    "id": 104,
+    "title": "가을밤에 든 생각",
+    "artist": "잔나비",
+    "album": "Jannabi's Small Pieces I - EP",
+    "genre": "인디",
+    "moods": [
+      "calm",
+      "lonely"
+    ],
+    "duration": 187
+  },
+  {
+    "id": 105,
+    "title": "She",
+    "artist": "잔나비",
+    "album": "She - Single",
+    "genre": "인디",
+    "moods": [
+      "calm",
+      "excited"
+    ],
+    "duration": 194
+  },
+  {
+    "id": 106,
+    "title": "Fine",
+    "artist": "태연",
+    "album": "My Voice - The 1st Album",
+    "genre": "발라드",
+    "moods": [
+      "sad",
+      "lonely"
+    ],
+    "duration": 209
+  },
+  {
+    "id": 107,
+    "title": "Rain",
+    "artist": "태연",
+    "album": "Rain - SM STATION",
+    "genre": "발라드",
+    "moods": [
+      "calm",
+      "lonely"
+    ],
+    "duration": 222
+  }
+]
